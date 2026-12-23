@@ -42,9 +42,9 @@ See [variables](/defaults/main.yml) for the full list with raw defaults.
 
 | Variable | Default | Description |
 |----------|---------|--------------|
-| `cloudbase_init_version` | `1.1.8` | Release to install, used to build the URL. |
+| `cloudbase_init_version` | `1.1.9` | Release to install, used to build the URL. |
 | `cloudbase_init_url` | GitHub release URL (x64) | URL of the MSI. |
-| `cloudbase_init_checksum` | SHA256 of the 1.1.8 x64 MSI, else empty | SHA256 of the MSI, to set together with another version or URL. Not checked when empty. |
+| `cloudbase_init_checksum` | SHA256 of the 1.1.9 x64 MSI, else empty | SHA256 of the MSI, to set together with another version or URL. Not checked when empty. |
 | `cloudbase_init_logging_serial_port` | `COM1` | Serial port receiving the logs (`LOGGINGSERIALPORTNAME`). |
 
 ### Notes
@@ -94,8 +94,8 @@ Install another release.
   roles:
     - role: ansible-apps_cloudbase-init_windows
   vars:
-    cloudbase_init_version: "1.1.9"
-    cloudbase_init_checksum: "ffbf80515a7311ed00800276a6af7aab23b41d7acf13e79ce3d2d56844f638f7"
+    cloudbase_init_version: "1.1.8"
+    cloudbase_init_checksum: "0e7fa42e0cbc0ce7657f85730b0c6cc7afc4087a3639df0ff51a721a0be19bd5"
 ```
 
 ## License
